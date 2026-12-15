@@ -25,7 +25,7 @@ Nomos gives the agent a smaller, state-aware set of choices. As a co-processor, 
 ---
 
 > [!TIP]
-> [Download the model here](https://huggingface.co/collections/yafitzdev/nomos-v1)
+> [Download the model on HuggingFace 🤗](https://huggingface.co/collections/yafitzdev/nomos-v1)
 
 ---
 
