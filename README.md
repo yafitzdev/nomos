@@ -2,7 +2,7 @@
 
 # Nomos
 
-### A CPU-runnable co-processor for tool-using agents
+### A CPU-runnable decision model for tool-using agents for progressive disclosure
 
 **Find the next useful tool. Check the proposed call before it runs.**
 
@@ -16,11 +16,16 @@
 
 ## Why it exists
 
-An agent with many tools must choose what to do next from the tools that are legal *right now*. The right choice depends on its objective, what it has already learned, and what each tool can do. Putting an entire registry of descriptions and schemas into every prompt costs tokens and leaves the agent to sort through irrelevant options.
+An agent with many tools must choose what to do next from the tools that are legal *right now*. The right choice depends on its objective, what it has already learned, and what each tool can do. Putting an entire registry of descriptions and schemas into every prompt costs tokens and leaves the agent to sort through irrelevant options. This problem has largely been solved with a tool-search tool (progressive disclosure). Nomos proposes an alternative solution.
 
 Nomos gives the agent a smaller, state-aware set of choices. As a co-processor, it ranks useful next tools and checks a proposed call against the current state and tool contract before execution.
 
 > A tool can be relevant to the task and still be premature: the agent may need to inspect a file before it can safely edit it.
+
+---
+
+> [!TIP]
+> [Download the model here](https://huggingface.co/collections/yafitzdev/nomos-v1)
 
 ---
 
